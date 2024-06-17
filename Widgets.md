@@ -19,27 +19,98 @@ Text - Colocar o nome do app
 
 ~sobre: Uma tela que trás as regiões litorais mapeadas e suas informações
 
-Scaffold - Suporta a barra do aplicativo (App bar) barra de navegação inferior.
+Scaffold - É o layout estrutural básico que contém a barra de aplicativo, corpo e barra de navegação inferior.
 
-AppBar - Inclui os icons de ação no topo da tela.
+AppBar - Componente que exibe a barra de aplicativo no topo da tela.
 
-Collumn -  Organiza os widgets verticalmente (organiza os elementos que formam a tela).
+Column - Widget que organiza outros widgets verticalmente em uma coluna.
 
-Padding - É usado para criar espaçamento ao redor do campo de busca e dos cabeçalhos das colunas.
+Padding - Widget utilizado para adicionar espaçamento interno ao redor de seus filhos.
 
-TextField -  É usado para criar o campo de busca, onde o usuário pode digitar o texto de pesquisa.
+Align - Widget que alinha seu filho dentro dele em uma determinada direção.
 
-Row - Organiza widgets horizontalmente. Na tela é utilizado para organizar os cabeçalhos das colunas (Avaliação, Nome, litoral e Username).
+Text - Exibe texto na interface do usuário.
 
-ListView.builder -  Trás listas roláveis.
+TextField - Widget que permite ao usuário inserir texto.
 
-ListTile - Cria um item na lista.
+Row - Widget que organiza outros widgets horizontalmente em uma linha.
 
-Chip - demonstra informações adicionais de forma compacta, no caso "Região do litoral".
+ListView.builder - Widget que cria uma lista rolável de widgets com base em um conjunto de dados.
 
-BottomNavigationBar - Barra de navegação inferior com ícones e rótulos.
+GestureDetector - Widget usado para detectar gestos do usuário em seus filhos.
 
-Navigator - Navegação entre as telas do App.
+BottomNavigationBar - Exibe uma barra de navegação na parte inferior da tela com itens de navegação.
+
+<h1> Sobre </h1>
+
+~Sobre: Uma tela que referencia o lugar selecionado trazendo informações sobre e um caminho para o catálogo e o mapa da região.
+
+![image](https://github.com/Kinho337/Mapaulista/assets/150250683/f3ea9fdc-e6ea-4bfd-8e0c-7ceeeccf0cc3)
+
+Scaffold - Layout estrutural básico da tela de detalhes.
+
+AppBar - Barra de aplicativo personalizada para exibir o nome do local como título.
+
+SingleChildScrollView - Widget que permite rolar seu conteúdo verticalmente quando necessário.
+
+Column - Organiza widgets verticalmente na tela de detalhes.
+
+Text - Exibe texto na interface do usuário.
+
+Image.asset - Exibe imagens do diretório de ativos do aplicativo.
+
+ElevatedButton - Botão com elevação que responde ao toque do usuário.
+
+<h1> Catálogo </h1>
+
+~Sobre: Uma tela que contém pontos importantes da região, listados em tópicos.
+
+![image](https://github.com/Kinho337/Mapaulista/assets/150250683/b36f1002-10a8-476a-84b9-f5a54e240426)
+
+Scaffold - É o layout estrutural básico que contém a barra de aplicativo, corpo e barra de navegação inferior.
+
+AppBar - Componente que exibe a barra de aplicativo no topo da tela.
+
+Column - Widget que organiza outros widgets verticalmente em uma coluna.
+
+Padding - Widget utilizado para adicionar espaçamento interno ao redor de seus filhos.
+
+Align - Widget que alinha seu filho dentro dele em uma determinada direção.
+
+Text - Exibe texto na interface do usuário.
+
+Row - Widget que organiza outros widgets horizontalmente em uma linha.
+
+ListView.builder - Widget que cria uma lista rolável de widgets com base em um conjunto de dados.
+
+GestureDetector - Widget usado para detectar gestos do usuário em seus filhos.
+
+<h1> Sobre o lugar </h1>
+
+~Sobre: Mostra informações relevantes sobre um determinado lugar da lista.
+
+"Praia São José menino"
+![image](https://github.com/Kinho337/Mapaulista/assets/150250683/6a281cf3-a8b6-4ee3-a3ad-9df55f651285)
+
+"Aquário municipal de Santos"
+![image](https://github.com/Kinho337/Mapaulista/assets/150250683/b4225ec4-9209-48df-b61f-df88ef3ca51d)
+
+Scaffold - Layout estrutural básico da tela de detalhes.
+
+AppBar - Barra de aplicativo personalizada para exibir o nome do local como título.
+
+SingleChildScrollView - Widget que permite rolar seu conteúdo verticalmente quando necessário.
+
+Column - Organiza widgets verticalmente na tela de detalhes.
+
+Text - Exibe texto na interface do usuário.
+
+Image.asset - Exibe imagens do diretório de ativos do aplicativo.
+
+ElevatedButton - Botão com elevação que responde ao toque do usuário.
+
+
+
 
 
 
