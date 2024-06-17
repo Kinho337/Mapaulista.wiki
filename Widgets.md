@@ -3,7 +3,7 @@
 ![image](https://github.com/Kinho337/Mapaulista/assets/150250683/90eef6f4-9822-4b92-93ef-e2a148ba3939)
 
 
-~sobre: Uma tela de inicio com o nome do app e um botão para levar a tela inicial.
+### sobre: Uma tela de inicio com o nome do app e um botão para levar a tela inicial.
 
 Collumn - Ajustar a ordem dos elementos
 
@@ -17,7 +17,7 @@ Text - Colocar o nome do app
 
 ![image](https://github.com/Kinho337/Mapaulista/assets/150250683/0ffe0bc7-d771-4bd3-88c1-805d47a43053)
 
-~sobre: Uma tela que trás as regiões litorais mapeadas e suas informações
+### sobre: Uma tela que trás as regiões litorais mapeadas e suas informações
 
 Scaffold - É o layout estrutural básico que contém a barra de aplicativo, corpo e barra de navegação inferior.
 
@@ -43,7 +43,7 @@ BottomNavigationBar - Exibe uma barra de navegação na parte inferior da tela c
 
 <h1> Sobre </h1>
 
-~Sobre: Uma tela que referencia o lugar selecionado trazendo informações sobre e um caminho para o catálogo e o mapa da região.
+### Sobre: Uma tela que referencia o lugar selecionado trazendo informações sobre e um caminho para o catálogo e o mapa da região.
 
 ![image](https://github.com/Kinho337/Mapaulista/assets/150250683/f3ea9fdc-e6ea-4bfd-8e0c-7ceeeccf0cc3)
 
@@ -63,7 +63,7 @@ ElevatedButton - Botão com elevação que responde ao toque do usuário.
 
 <h1> Catálogo </h1>
 
-~Sobre: Uma tela que contém pontos importantes da região, listados em tópicos.
+### Sobre: Uma tela que contém pontos importantes da região, listados em tópicos.
 
 ![image](https://github.com/Kinho337/Mapaulista/assets/150250683/b36f1002-10a8-476a-84b9-f5a54e240426)
 
@@ -87,7 +87,7 @@ GestureDetector - Widget usado para detectar gestos do usuário em seus filhos.
 
 <h1> Sobre o lugar </h1>
 
-~Sobre: Mostra informações relevantes sobre um determinado lugar da lista.
+### Sobre: Mostra informações relevantes sobre um determinado lugar da lista.
 
 "Praia São José menino"
 
