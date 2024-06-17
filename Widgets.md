@@ -90,9 +90,11 @@ GestureDetector - Widget usado para detectar gestos do usuário em seus filhos.
 ~Sobre: Mostra informações relevantes sobre um determinado lugar da lista.
 
 "Praia São José menino"
+
 ![image](https://github.com/Kinho337/Mapaulista/assets/150250683/6a281cf3-a8b6-4ee3-a3ad-9df55f651285)
 
 "Aquário municipal de Santos"
+
 ![image](https://github.com/Kinho337/Mapaulista/assets/150250683/b4225ec4-9209-48df-b61f-df88ef3ca51d)
 
 Scaffold - Layout estrutural básico da tela de detalhes.
